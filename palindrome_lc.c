@@ -1,6 +1,6 @@
 bool isPalindrome(int x) 
 {
-    int r,s=0,k=0,a=x;
+    long int r,s=0,k=0,a=x;
     if(x<0)
     {
      return 0;
